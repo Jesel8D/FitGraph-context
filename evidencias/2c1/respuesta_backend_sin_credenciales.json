@@ -1,0 +1,26 @@
+{
+  "http_status": 201,
+  "sesion": {
+    "id": "02566072-2c03-4b19-a848-1207e6d89fac",
+    "estado": "completada",
+    "id_sesion_planificada_grafo": "S001"
+  },
+  "bitacora": {
+    "version": 1,
+    "sesion_id": "02566072-2c03-4b19-a848-1207e6d89fac",
+    "ejercicios": [
+      {
+        "series": [
+          {
+            "rir": 2,
+            "numero": 1,
+            "carga_kg": 23.5,
+            "repeticiones": 11
+          }
+        ],
+        "id_ejercicio_grafo": "EX-01"
+      }
+    ],
+    "observaciones": "E2E 2C.1 f03eacf9-0002-457b-8db6-c64866d75e89"
+  }
+}

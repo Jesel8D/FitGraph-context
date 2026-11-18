@@ -1,0 +1,13 @@
+fuentes-locales/
+.env
+.env.*
+!.env.example
+*.log
+*.key
+*.pem
+*.p12
+*.pfx
+*.sqlite
+*.db
+.DS_Store
+Thumbs.db
